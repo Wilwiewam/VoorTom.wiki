@@ -1,4 +1,4 @@
-##Welcome to the VoorTom wiki!
+# Welcome to the VoorTom wiki!
 
 Hier staat uitleg voor de voorwiki tom
 
